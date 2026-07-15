@@ -1,0 +1,11 @@
+node_modules/
+*.db
+*.db-shm
+*.db-wal
+uploads/
+.env
+frontend/.env
+dist/
+.DS_Store
+Thumbs.db
+*.log
